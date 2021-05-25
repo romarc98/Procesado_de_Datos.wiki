@@ -10,14 +10,14 @@ Con esto en el aire, nos disponemos a presentar la estructura del proyecto para 
 
 En <>code encontramos la siguiente estructura lineal de ficheros (ya que no se dispone ninguna carpeta siendo únicamente ficheros):
 
->> .gitignore
->> .Rdata
->> .Rhistory
->>  Preprocesado_de_Datos.rmd
->>  Preprocesado_de_Datos.html
->>  Preprocesado_de_Datos.pdf
->>  winequality-red.csv
->>  WINE_CLEAN.csv
+* .gitignore
+* .Rdata
+* .Rhistory
+*  Preprocesado_de_Datos.rmd
+*  Preprocesado_de_Datos.html
+*  Preprocesado_de_Datos.pdf
+*  winequality-red.csv
+*  WINE_CLEAN.csv
 
 Una vez familiarizados con la estructura, a continuación describimos como leer al análisis:
 
@@ -34,7 +34,7 @@ Para acabar, los ficheros .gitignore, .Rdata y .Rhistory, no tiene un uso espec�
 Sin más preámbulos, SALUT!
 
 
-* ** En este punto anexo a la WIKI, comentar que a pesar de que la actividad está pensada para llevarse a cabo en parejas, por mi situación laboral actual y la dificultad de agendar y cuadrar un equipo a causa de la irregularidad de esta, me he visto incapaz de trabajar esta asignatura y proyecto en grupo y/o pareja y ese es el motivo por el cual lo he presentado por mi cuenta por lo que ante todo me disculpo. No me puedo implicar en un equipo por parejas ya que no sé qué disponibilidad voy a tener yo mismo hasta finalizar el día y/o la semana y no quiero arrastrar a nadie por este hecho...** *
+** En este punto anexo a la WIKI, comentar que a pesar de que la actividad está pensada para llevarse a cabo en parejas, por mi situación laboral actual y la dificultad de agendar y cuadrar un equipo a causa de la irregularidad de esta, me he visto incapaz de trabajar esta asignatura y proyecto en grupo y/o pareja y ese es el motivo por el cual lo he presentado por mi cuenta por lo que ante todo me disculpo. No me puedo implicar en un equipo por parejas ya que no sé qué disponibilidad voy a tener yo mismo hasta finalizar el día y/o la semana y no quiero arrastrar a nadie por este hecho...** 
 
 
 
