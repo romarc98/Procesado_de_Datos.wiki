@@ -10,14 +10,14 @@ Con esto en el aire, nos disponemos a presentar la estructura del proyecto para 
 
 En <>code encontramos la siguiente estructura lineal de ficheros (ya que no se dispone ninguna carpeta siendo únicamente ficheros):
 
-> .gitignore
-> .Rdata
-> .Rhistory
->  Preprocesado_de_Datos.rmd
->  Preprocesado_de_Datos.html
->  Preprocesado_de_Datos.pdf
->  winequality-red.csv
->  WINE_CLEAN.csv
+>> .gitignore
+>> .Rdata
+>> .Rhistory
+>>  Preprocesado_de_Datos.rmd
+>>  Preprocesado_de_Datos.html
+>>  Preprocesado_de_Datos.pdf
+>>  winequality-red.csv
+>>  WINE_CLEAN.csv
 
 Una vez familiarizados con la estructura, a continuación describimos como leer al análisis:
 
